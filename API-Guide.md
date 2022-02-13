@@ -102,3 +102,123 @@ Shortcut for `SVGElement.setAttributeNS()` method.
 | value | <code>string</code> | attribute value |
 | [ns] | <code>string</code> | attribute namespace |
 
+# Blocks (src/blocks)
+<a name="documentBody"></a>
+
+## documentBody : <code>string</code>
+A global namespace for `document.body`.
+
+**Kind**: global constant  
+
+<a name="documentElement"></a>
+
+## documentElement : <code>string</code>
+A global namespace for `document.documentElement` or the `<html>`.
+
+**Kind**: global constant  
+
+<a name="documentHead"></a>
+
+## documentHead : <code>string</code>
+A global namespace for `document.head`.
+
+**Kind**: global constant  
+
+# Boolean (src/boolean)
+<a name="isApple"></a>
+
+## isApple : <code>boolean</code>
+A global `boolean` for Apple browsers.
+
+**Kind**: global constant  
+<a name="isFirefox"></a>
+
+## isFirefox
+A global boolean for Gecko browsers. When writing this file,
+Gecko was not supporting `userAgentData`.
+
+**Kind**: global constant  
+<a name="isMobile"></a>
+
+## isMobile : <code>boolean</code>
+A global `boolean` for mobile detection.
+
+**Kind**: global constant  
+<a name="support3DTransform"></a>
+
+## support3DTransform : <code>boolean</code>
+A global `boolean` for CSS3 3D transform support.
+
+**Kind**: global constant  
+<a name="supportAnimation"></a>
+
+## supportAnimation : <code>boolean</code>
+A global `boolean` for CSS3 animation support.
+
+**Kind**: global constant  
+<a name="supportPassive"></a>
+
+## supportPassive : <code>boolean</code>
+A global `boolean` for passive events support,
+in general event options are not suited for scroll prevention.
+
+**Kind**: global constant  
+**See**: https://github.com/WICG/EventListenerOptions/blob/gh-pages/explainer.md#feature-detection  
+<a name="supportTouch"></a>
+
+## supportTouch : <code>boolean</code>
+A global `boolean` for touch events support.
+
+**Kind**: global constant  
+<a name="supportTransform"></a>
+
+## supportTransform : <code>boolean</code>
+A global `boolean` for CSS3 transform support.
+
+**Kind**: global constant  
+<a name="supportTransition"></a>
+
+## supportTransition : <code>boolean</code>
+A global `boolean` for CSS3 transition support.
+
+**Kind**: global constant  
+
+# Class (src/class)
+<a name="addClass"></a>
+
+### addClass(element, [className]) ⇒ <code>void</code>
+Add class name to `HTMLElement.classList`.
+
+**Kind**: global function
+**Returns**: <code>void</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | <code>HTMLElement</code> \| <code>Element</code> | target element |
+| [className] | <code>string</code> | the `className` to add |
+
+<a name="hasClass"></a>
+
+### hasClass(element, [className]) ⇒ <code>void</code>
+Check class in `HTMLElement.classList`.
+
+**Kind**: global function
+**Returns**: <code>boolean</code> - the query result
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | <code>HTMLElement</code> \| <code>Element</code> | target element |
+| [className] | <code>string</code> | the `className` to check |
+
+<a name="removeClass"></a>
+
+### hasClass(element, [className]) ⇒ <code>void</code>
+Remove class from `HTMLElement.classList`.
+
+**Kind**: global function
+**Returns**: <code>void</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | <code>HTMLElement</code> \| <code>Element</code> | target element |
+| [className] | <code>string</code> | the `className` to remove |
