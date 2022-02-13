@@ -269,3 +269,4 @@ Add an event listener to an eligible target and remove it once callback is calle
 | listener | <code>EventListener</code> | the event listener |
 | options | <code>AddEventListenerOptions</code> \| <code>boolean</code> | event listener options |
 
+# Miscelanious (src/misc)
