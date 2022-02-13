@@ -4,4 +4,7 @@
 npm install shorter-js
 ```
 
-# WWW
+# Web
+```html
+<script src="//cdn.jsdelivr.net/npm/shorter-js/dist/shorter-js.min.js"></script>
+```
