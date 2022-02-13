@@ -270,88 +270,6 @@ Add an event listener to an eligible target and remove it once callback is calle
 | options | <code>AddEventListenerOptions</code> \| <code>boolean</code> | event listener options |
 
 # Miscellaneous (src/misc)
-## Constants
-
-<dl>
-<dt><a href="#componentData">componentData</a> : <code>Map.&lt;string, Map.&lt;(HTMLElement|Element), Record.&lt;string, any&gt;&gt;&gt;</code></dt>
-<dd></dd>
-<dt><a href="#Data">Data</a></dt>
-<dd><p>An interface for web components background data.</p>
-</dd>
-<dt><a href="#getInstance">getInstance</a> : <code>SHORTER.getInstance.&lt;any&gt;</code></dt>
-<dd><p>An alias for <code>Data.get()</code>.</p>
-</dd>
-<dt><a href="#passiveHandler">passiveHandler</a> : <code>Partial.&lt;AddEventListenerOptions&gt;</code></dt>
-<dd><p>A global namespace for most scroll event listeners.</p>
-</dd>
-<dt><a href="#passiveHandler">passiveHandler</a> : <code>Partial.&lt;AddEventListenerOptions&gt;</code> | <code>boolean</code></dt>
-<dd><p>A global namespace for most scroll event listeners in legacy browsers.</p>
-</dd>
-<dt><a href="#TimeCache">TimeCache</a> : <code>Map.&lt;(HTMLElement|Element), any&gt;</code></dt>
-<dd></dd>
-<dt><a href="#Timer">Timer</a></dt>
-<dd><p>An interface for one or more <code>TimerHandler</code>s per <code>Element</code>.</p>
-</dd>
-<dt><a href="#Version">Version</a> : <code>string</code></dt>
-<dd><p>A global namespace for library version.</p>
-</dd>
-</dl>
-
-## Functions
-
-<dl>
-<dt><a href="#ArrayFrom">ArrayFrom(arr)</a> ⇒ <code>Array.&lt;any&gt;</code></dt>
-<dd><p>Shortcut for <code>Array.from()</code> static method.</p>
-</dd>
-<dt><a href="#dispatchEvent">dispatchEvent(element, event)</a></dt>
-<dd><p>Shortcut for the <code>Element.dispatchEvent(Event)</code> method.</p>
-</dd>
-<dt><a href="#distinct">distinct(value, index, self)</a> ⇒ <code>boolean</code></dt>
-<dd><p>JavaScript <code>Array</code> distinct.</p>
-</dd>
-<dt><a href="#Float32ArrayFrom">Float32ArrayFrom(arr)</a> ⇒ <code>Float32Array</code></dt>
-<dd><p>Shortcut for <code>Float32Array.from()</code> static method.</p>
-</dd>
-<dt><a href="#Float64ArrayFrom">Float64ArrayFrom(arr)</a> ⇒ <code>Float64Array</code></dt>
-<dd><p>Shortcut for <code>Float64Array.from()</code> static method.</p>
-</dd>
-<dt><a href="#noop">noop()</a></dt>
-<dd><p>A generic function with empty body.</p>
-</dd>
-<dt><a href="#ObjectAssign">ObjectAssign(obj, source)</a></dt>
-<dd><p>Shortcut for <code>Object.assign()</code> static method.</p>
-</dd>
-<dt><a href="#ObjectKeys">ObjectKeys(obj)</a> ⇒ <code>Array.&lt;string&gt;</code></dt>
-<dd><p>Shortcut for <code>Object.keys()</code> static method.</p>
-</dd>
-<dt><a href="#ObjectValues">ObjectValues(obj)</a> ⇒ <code>Array.&lt;any&gt;</code></dt>
-<dd><p>Shortcut for <code>Object.values()</code> static method.</p>
-</dd>
-<dt><a href="#setElementStyle">setElementStyle(element, styles)</a></dt>
-<dd><p>Shortcut for multiple uses of <code>HTMLElement.style.propertyName</code> method.</p>
-</dd>
-<dt><a href="#toLowerCase">toLowerCase(source)</a> ⇒ <code>string</code></dt>
-<dd><p>Shortcut for <code>String.toLowerCase()</code>.</p>
-</dd>
-<dt><a href="#toUpperCase">toUpperCase(source)</a> ⇒ <code>string</code></dt>
-<dd><p>Shortcut for <code>String.toUpperCase()</code>.</p>
-</dd>
-</dl>
-
-## Typedefs
-
-<dl>
-<dt><a href="#niceValue">niceValue</a> : <code>string</code> | <code>HTMLElement</code> | <code>function</code> | <code>number</code> | <code>boolean</code> | <code>null</code></dt>
-<dd><p>The raw value or a given component option.</p>
-</dd>
-</dl>
-
-<a name="componentData"></a>
-
-## componentData : <code>Map.&lt;string, Map.&lt;(HTMLElement\|Element), Record.&lt;string, any&gt;&gt;&gt;</code>
-**Kind**: global constant  
-<a name="Data"></a>
-
 ## Data
 An interface for web components background data.
 
@@ -629,9 +547,3 @@ Shortcut for `String.toUpperCase()`.
 | --- | --- | --- |
 | source | <code>string</code> | input string |
 
-<a name="niceValue"></a>
-
-## niceValue : <code>string</code> \| <code>HTMLElement</code> \| <code>function</code> \| <code>number</code> \| <code>boolean</code> \| <code>null</code>
-The raw value or a given component option.
-
-**Kind**: global typedef  
