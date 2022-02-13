@@ -105,21 +105,21 @@ Shortcut for `SVGElement.setAttributeNS()` method.
 # Blocks (src/blocks)
 <a name="documentBody"></a>
 
-## documentBody : <code>string</code>
+## documentBody : <code>HTMLBodyElement</code>
 A global namespace for `document.body`.
 
 **Kind**: global constant  
 
 <a name="documentElement"></a>
 
-## documentElement : <code>string</code>
+## documentElement : <code>HTMLHTMLElement</code>
 A global namespace for `document.documentElement` or the `<html>`.
 
 **Kind**: global constant  
 
 <a name="documentHead"></a>
 
-## documentHead : <code>string</code>
+## documentHead : <code>HTMLHeadElement</code>
 A global namespace for `document.head`.
 
 **Kind**: global constant  
@@ -199,7 +199,7 @@ Add class name to `HTMLElement.classList`.
 
 <a name="hasClass"></a>
 
-### hasClass(element, [className]) ⇒ <code>void</code>
+### hasClass(element, [className]) ⇒ <code>boolean</code>
 Check class in `HTMLElement.classList`.
 
 **Kind**: global function
@@ -222,3 +222,49 @@ Remove class from `HTMLElement.classList`.
 | --- | --- | --- |
 | element | <code>HTMLElement</code> \| <code>Element</code> | target element |
 | [className] | <code>string</code> | the `className` to remove |
+
+# Event (src/event)
+<a name="on"></a>
+
+### on(element, [eventName], listener, options) ⇒ <code>void</code>
+Add event listener to an eligible event target.
+
+**Kind**: global function
+**Returns**: <code>void</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | <code>HTMLElement</code> \| <code>Element</code> \| <code>Document</code> \| <code>Window</code> | target element |
+| [eventName] | <code>string</code> | the name of the event |
+| listener | <code>EventListener</code> | the event listener |
+| options | <code>AddEventListenerOptions</code> \| <code>boolean</code> | event listener options |
+
+<a name="off"></a>
+
+### off(element, [eventName], listener, options) ⇒ <code>void</code>
+Remove event listener from event target.
+
+**Kind**: global function
+**Returns**: <code>void</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | <code>HTMLElement</code> \| <code>Element</code> \| <code>Document</code> \| <code>Window</code> | target element |
+| [eventName] | <code>string</code> | the name of the event |
+| listener | <code>EventListener</code> | the event listener |
+| options | <code>AddEventListenerOptions</code> \| <code>boolean</code> | event listener options |
+
+<a name="one"></a>
+
+### one(element, [eventName], listener, options) ⇒ <code>void</code>
+Add an event listener to an eligible target and remove it once callback is called.
+
+**Kind**: global function
+**Returns**: <code>void</code>  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | <code>HTMLElement</code> \| <code>Element</code> \| <code>Document</code> \| <code>Window</code> | target element |
+| [eventName] | <code>string</code> | the name of the event |
+| listener | <code>EventListener</code> | the event listener |
+| options | <code>AddEventListenerOptions</code> \| <code>boolean</code> | event listener options |
