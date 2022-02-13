@@ -133,7 +133,7 @@ A global `boolean` for Apple browsers.
 **Kind**: global constant  
 <a name="isFirefox"></a>
 
-## isFirefox
+## isFirefox : <code>boolean</code>
 A global boolean for Gecko browsers. When writing this file,
 Gecko was not supporting `userAgentData`.
 
@@ -268,3 +268,4 @@ Add an event listener to an eligible target and remove it once callback is calle
 | [eventName] | <code>string</code> | the name of the event |
 | listener | <code>EventListener</code> | the event listener |
 | options | <code>AddEventListenerOptions</code> \| <code>boolean</code> | event listener options |
+
