@@ -519,9 +519,22 @@ Returns a namespaced `CustomEvent` specific to a web component and enables addin
 | EventType | `string` | the custom event name |
 | config | `object` | additional event properties specific to a web component, usually `relatedTarget` and other properties |
 
+
 ### passiveHandler
 A global namespace for most scroll event listeners, an object with `passive`: *true* value.
 * **Kind**: global constant  
+
+
+### reflow
+Utility to force re-paint of an `HTMLElement` target.
+
+* **Kind**: global function  
+* **Syntax**: `reflow(element)`
+* **Returns**: `number` the target's `offsetHeight`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | target element |
 
 
 ### setElementStyle
@@ -606,4 +619,17 @@ Shortie for `String.toUpperCase()`.
 | Param | Type | Description |
 | --- | --- | --- |
 | source | `string` | input string |
+
+
+### tryWrapper
+Utility to wrap a callback in a `try()` and `catch(e)` closure.
+
+* **Kind**: global function  
+* **Syntax**: `tryWrapper(callback, origin)`
+* **Returns**: `void`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| callback | `function` | the callback to be executed within the wrapper |
+| origin | `string` | some minimal information on the context of potential error(s) |
 
