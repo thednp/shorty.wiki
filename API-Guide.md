@@ -1053,3 +1053,94 @@ Utility to wrap a callback in a `try()` and `catch(e)` closure.
 | callback | `function` | the callback to be executed within the wrapper |
 | origin | `string` | some minimal information on the context of potential error(s) |
 
+
+## selectors (src/selectors)
+
+### closest
+Shortie for `HTMLElement.closest` method which also works with children of `ShadowRoot`. The order of the parameters is intentional since they're both required.
+
+* **Kind**: global function  
+* **Syntax**: `closest(element, selector)`
+* **Returns**: `HTMLElement`
+* **See**: https://stackoverflow.com/q/54520554/803358
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | target element |
+| selector | `string` | the parent selector |
+
+
+### getCustomElements
+Returns an `Array` of `Node` elements that are registered as `CustomElement`.
+
+* **Kind**: global function  
+* **Syntax**: `getCustomElements(parent)`
+* **Returns**: `Array<HTMLElement|Element>`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| parent | `HTMLElement` \| `Element` \| `Node` \| `Document` | parent element |
+
+
+### getElementById
+Shortie for `document.getElementById` which returns an `Element` from the document that matches the given id.
+
+* **Kind**: global function  
+* **Syntax**: `getElementById(id)`
+* **Returns**: `HTMLElement | Element`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| id | `string` | element id |
+
+
+### getElementsByClassName
+Shortie for `document.getElementsByClassName` which returns an `HTMLCollection` from the document or a given parent element.
+
+* **Kind**: global function  
+* **Syntax**: `getElementsByClassName(className, parent)`
+* **Returns**: `HTMLCollectionOf<HTMLElement | Element>`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| className | `string` | class name |
+| parent | `HTMLElement` \| `Element` \| `Node` \| `Document` | parent element |
+
+
+### getElementsByTagName
+Shortie for `document.getElementsByTagName` which returns an `HTMLCollection` from the document or a given parent element.
+
+* **Kind**: global function  
+* **Syntax**: `getElementsByTagName(tagName, parent)`
+* **Returns**: `HTMLCollectionOf<HTMLElement | Element>`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| tagName | `string` | element tag name |
+| parent | `HTMLElement` \| `Element` \| `Node` \| `Document` | parent element |
+
+
+### querySelector
+Utility to check if target is typeof `HTMLElement`, `Element`, `Node` or find one that matches a given selector.
+
+* **Kind**: global function  
+* **Syntax**: `querySelector(selector, parent)`
+* **Returns**: `HTMLElement | Element`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| selector | `string` | any valid selector string |
+| parent | `HTMLElement` \| `Element` \| `Node` \| `Document` | parent element |
+
+
+### querySelectorAll
+A shortie for `(document|Element).querySelectorAll`.
+
+* **Kind**: global function  
+* **Syntax**: `querySelectorAll(selector, parent)`
+* **Returns**: `NodeListOf<HTMLElement | Element>`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| selector | `string` | any valid selector string |
+| parent | `HTMLElement` \| `Element` \| `Node` \| `Document` | parent element |
