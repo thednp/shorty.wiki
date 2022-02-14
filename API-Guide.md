@@ -188,7 +188,7 @@ Add class name to `HTMLElement.classList`.
 | className | `string` | the `className` to add |
 
 
-### hasClass(element, [className]) ⇒ `boolean`
+### hasClass
 Check class in `HTMLElement.classList`.
 
 * **Kind**: global function
@@ -278,7 +278,7 @@ Sets web components data.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
 | instance | `Object` | the component instance |
 
@@ -304,103 +304,96 @@ Returns the instance associated with the target.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
 
 
 #### Data.remove
 Removes web components data.
 
-**Kind**: static method of [`Data`](#Data)  
+* **Kind**: static method of [`Data`](#Data)  
 * **Syntax**: `Data.remove(target, component)`
 * **Returns**: `void`
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
 
 
 ### getInstance
-An shortie alias for `Data.get()`.
+An shortie alias for [`Data.get`](#Data.get).
 
-**Kind**: global constant  
+* **Kind**: global constant  
 * **Syntax**: `getInstance(target, component)`
-* **Returns**: `Object` - the component instance  
+* **Returns**: `Object` - the component instance 
 
-### passiveHandler : `Partial.&lt;AddEventListenerOptions&gt;`
-A global namespace for most scroll event listeners.
+| Param | Type | Description |
+| --- | --- | --- |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
+| component | `string` | the component's name or a unique key |
 
+
+### passiveHandler
+A global namespace for most scroll event listeners, an object with `passive`: *true* value.
 **Kind**: global constant  
-<a name="passiveHandler"></a>
 
-### passiveHandler : `Partial.&lt;AddEventListenerOptions&gt;` \| `boolean`
-A global namespace for most scroll event listeners in legacy browsers.
-
-**Kind**: global constant  
-<a name="TimeCache"></a>
 
 ### Timer
 An interface that allows adding one or more `TimerHandler`s per `Element`. This comes in handy if you want to check if the callback was fired at any time.
 
-**Kind**: global constant  
-**See**: https://github.com/thednp/navbar.js/  
+* **Kind**: global constant  
+* **See**: https://github.com/thednp/navbar.js/  
 
-* [Timer](#Timer)
-    * [.set(target, callback, delay, [key])](#Timer.set)
-    * [.get(target, [key])](#Timer.get) ⇒ `number`
-    * [.clear(target, [key])](#Timer.clear)
-
-<a name="Timer.set"></a>
-
-### Timer.set(target, callback, delay, [key])
+#### Timer.set
 Sets a new timeout timer for an element, or element -> key association.
 
-**Kind**: static method of [`Timer`](#Timer)  
+* **Kind**: static method of [`Timer`](#Timer)  
+* **Syntax**: `Timer.set(target, callback, delay, key)`
+* **Returns**: `void`
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element |
-| callback | `ReturnType.&lt;TimerHandler&gt;` | the callback |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
+| callback | `ReturnType.<TimerHandler>` | the callback |
 | delay | `number` | the execution delay |
-| [key] | `string` | a unique key |
+| key | `string` | a unique key |
 
-<a name="Timer.get"></a>
 
-### Timer.get(target, [key]) ⇒ `number`
+#### Timer.get
 Returns the timer associated with the target.
 
-**Kind**: static method of [`Timer`](#Timer)  
-**Returns**: `number` - the timer  
+* **Kind**: static method of [`Timer`](#Timer)  
+* **Syntax**: `Timer.get(target, key)`
+* **Returns**: `number` - the timer  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element |
-| [key] | `string` | a unique |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
+| key | `string` | a unique |
 
-<a name="Timer.clear"></a>
 
-### Timer.clear(target, [key])
+#### Timer.clear
 Clears the element's timer.
 
-**Kind**: static method of [`Timer`](#Timer)  
+* **Kind**: static method of [`Timer`](#Timer)  
+* **Syntax**: `Timer.clear(target, key)`
+* **Returns**: `void`
 
 | Param | Type | Description |
 | --- | --- | --- |
 | target | `HTMLElement` \| `Element` \| `string` | target element |
-| [key] | `string` | a unique key |
+| key | `string` | a unique key |
 
 
-<a name="ArrayFrom"></a>
-
-### ArrayFrom(arr) ⇒ `Array.&lt;any&gt;`
+### ArrayFrom(arr) ⇒ `Array.<any>`
 Shortie for `Array.from()` static method.
 
 **Kind**: global function  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| arr | `Array.&lt;any&gt;` \| `HTMLCollection` \| `NodeList` \| `Map.&lt;any, any&gt;` | array-like iterable object |
+| arr | `Array.<any>` \| `HTMLCollection` \| `NodeList` \| `Map.<any, any>` | array-like iterable object |
 
 <a name="createElement"></a>
 
@@ -412,7 +405,7 @@ Add an event listener to an eligible target and remove it once callback is calle
 
 | Param | Type | Description |
 | --- | --- | --- |
-| param | Record.&lt;string, string&gt; \| string | `tagName` or object |
+| param | Record.<string, string> \| string | `tagName` or object |
 
 <a name="createElementNS"></a>
 
@@ -425,7 +418,7 @@ Add an event listener to an eligible target and remove it once callback is calle
 | Param | Type | Description |
 | --- | --- | --- |
 | namespace | string | `namespaceURI` to associate with the newly created `HTMLElement` |
-| param | Record.&lt;string, string&gt; \| string | `tagName` or object |
+| param | Record.<string, string> \| string | `tagName` or object |
 
 
 <a name="dispatchEvent"></a>
@@ -463,7 +456,7 @@ Shortie for `Float32Array.from()` static method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| arr | `Array.&lt;any&gt;` \| `HTMLCollection` \| `NodeList` | array-like iterable object |
+| arr | `Array.<any>` \| `HTMLCollection` \| `NodeList` | array-like iterable object |
 
 <a name="Float64ArrayFrom"></a>
 
@@ -474,7 +467,7 @@ Shortie for `Float64Array.from()` static method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| arr | `Array.&lt;any&gt;` \| `HTMLCollection` \| `NodeList` | array-like iterable object |
+| arr | `Array.<any>` \| `HTMLCollection` \| `NodeList` | array-like iterable object |
 
 <a name="noop"></a>
 
@@ -496,7 +489,7 @@ Shortie for `Object.assign()` static method.
 
 <a name="ObjectKeys"></a>
 
-### ObjectKeys(obj) ⇒ `Array.&lt;string&gt;`
+### ObjectKeys(obj) ⇒ `Array.<string>`
 Shortie for `Object.keys()` static method.
 
 **Kind**: global function  
@@ -507,7 +500,7 @@ Shortie for `Object.keys()` static method.
 
 <a name="ObjectValues"></a>
 
-### ObjectValues(obj) ⇒ `Array.&lt;any&gt;`
+### ObjectValues(obj) ⇒ `Array.<any>`
 Shortie for `Object.values()` static method.
 
 **Kind**: global function  
@@ -526,7 +519,7 @@ Shortie for multiple uses of `HTMLElement.style.propertyName` method.
 | Param | Type | Description |
 | --- | --- | --- |
 | element | `HTMLElement` \| `Element` | target element |
-| styles | `Partial.&lt;CSSStyleDeclaration&gt;` | attribute value |
+| styles | `Partial.<CSSStyleDeclaration>` | attribute value |
 
 <a name="toLowerCase"></a>
 
