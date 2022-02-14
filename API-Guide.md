@@ -239,7 +239,7 @@ Remove event listener from event target.
 
 * **Kind**: global function
 * **Syntax**: `off(element, eventName, listener, options)`
-**Returns**: `void`  
+* **Returns**: `void`  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -251,9 +251,9 @@ Remove event listener from event target.
 ### one
 Add an event listener to an eligible target and remove it once the listener is called.
 
-**Kind**: global function
-**Syntax**: `one(element, eventName, listener, options)`
-**Returns**: `void`  
+* **Kind**: global function
+* **Syntax**: `one(element, eventName, listener, options)`
+* **Returns**: `void`  
 
 | Param | Type | Description |
 | --- | --- | --- |
