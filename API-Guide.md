@@ -1,3 +1,6 @@
+## Note
+This page is under construction.
+
 ## Attributes (src/attr)
 
 ### getAttribute
@@ -5,11 +8,11 @@ Shortie for the `HTMLElement.getAttribute()` method.
 
 * **Syntax**: `getAttribute(element, attribute)`
 * **Kind**: global function  
-* **Returns**: `string` \| `null`
+* **Returns**: `string` | `null`
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -18,12 +21,12 @@ Shortie for the `HTMLElement.getAttributeNS()` method.
 
 * **Syntax**: `getAttributeNS(namespace, element, attribute)`
 * **Kind**: global function  
-* **Returns**: `string` \| `null`
+* **Returns**: `string` | `null`
 
 | Param | Type | Description |
 | --- | --- | --- |
 | namespace | `string` | attribute namespace |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -36,7 +39,7 @@ Shortie for the `HTMLElement.hasAttribute()` method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -50,7 +53,7 @@ Shortie for the `HTMLElement.hasAttributeNS()` method.
 | Param | Type | Description |
 | --- | --- | --- |
 | namespace | `string` | attribute namespace |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | attribute | `string` | attribute name |
 
 ### removeAttribute
@@ -62,7 +65,7 @@ Shortie for `HTMLElement.removeAttribute()` method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -76,7 +79,7 @@ Shortie for `HTMLElement.removeAttributeNS()` method.
 | Param | Type | Description |
 | --- | --- | --- |
 | namespace | `string` | attribute namespace |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -89,7 +92,7 @@ Shortie for `HTMLElement.setAttribute()` method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | attribute | `string` | attribute name |
 | value | `string` | attribute value |
 
@@ -104,7 +107,7 @@ Shortie for `SVGElement.setAttributeNS()` method.
 | Param | Type | Description |
 | --- | --- | --- |
 | namespace | `string` | attribute namespace |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | att | `string` | attribute name |
 | value | `string` | attribute value |
 
@@ -184,7 +187,7 @@ Add class name to `HTMLElement.classList`.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | className | `string` | the `className` to add |
 
 
@@ -197,7 +200,7 @@ Check class in `HTMLElement.classList`.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | className | `string` | the `className` to check |
 
 
@@ -210,7 +213,7 @@ Remove class from `HTMLElement.classList`.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` | target element |
+| element | `HTMLElement` | `Element` | target element |
 | className | `string` | the `className` to remove |
 
 ## Event (src/event)
@@ -225,10 +228,10 @@ Add event listener to an eligible event target.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` \| `Document` \| `Window` | target element |
+| element | `HTMLElement` | `Element` | `Document` | `Window` | target element |
 | eventName | `string` | the name of the event |
 | listener | `EventListener` | the event listener |
-| options | `AddEventListenerOptions` \| `boolean` | event listener options |
+| options | `AddEventListenerOptions` | `boolean` | event listener options |
 
 
 ### off
@@ -240,10 +243,10 @@ Remove event listener from event target.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` \| `Document` \| `Window` | target element |
+| element | `HTMLElement` | `Element` | `Document` | `Window` | target element |
 | eventName | `string` | the name of the event |
 | listener | `EventListener` | the event listener |
-| options | `AddEventListenerOptions` \| `boolean` | event listener options |
+| options | `AddEventListenerOptions` | `boolean` | event listener options |
 
 ### one
 Add an event listener to an eligible target and remove it once the listener is called.
@@ -254,20 +257,56 @@ Add an event listener to an eligible target and remove it once the listener is c
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` \| `Document` \| `Window` | the target element or node |
+| element | `HTMLElement` | `Element` | `Document` | `Window` | the target element or node |
 | eventName | `string` | the name of the event |
 | listener | `EventListener` | the event listener |
-| options | `AddEventListenerOptions` \| `boolean` | event listener options |
+| options | `AddEventListenerOptions` | `boolean` | event listener options |
 
 
 ## Miscellaneous (src/misc)
+
+### ArrayFrom
+Shortie for `Array.from()` static method.
+
+* **Kind**: global function  
+* **Syntax**: `ArrayFrom(array)`
+* **Returns**: `Array<any>`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| array | `Array.<any>` | `HTMLCollection` | `NodeList` | `Map.<any, any>` | array-like iterable object |
+
+
+### createElement
+Add an event listener to an eligible target and remove it once callback is called.
+
+* **Kind**: global function
+* **Syntax**: `createElement(param)`
+* **Returns**: `HTMLElement`  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| param | Record.<string, string> | string | `tagName` or configuration object |
+
+
+### createElementNS(param) ⇒ `HTMLElement`
+Add an event listener to an eligible target and remove it once callback is called.
+
+* **Kind**: global function
+* **Syntax**: `createElementNS(namespace, param)`
+* **Returns**: `HTMLElement`  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| namespace | string | `namespaceURI` to associate with the newly created `HTMLElement` |
+| param | Record.<string, string> | string | `tagName` or configuration object |
+
 
 ### Data
 An interface for web components background data.
 
 * **Kind**: global constant  
 * **See**: https://github.com/thednp/bootstrap.native/blob/master/src/components/base-component.js  
-
 
 #### Data.set
 Sets web components data.
@@ -278,7 +317,7 @@ Sets web components data.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
+| target | `HTMLElement` | `Element` | `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
 | instance | `Object` | the component instance |
 
@@ -288,7 +327,7 @@ Returns all instances for specified component.
 
 * **Kind**: static method of [`Data`](#Data)  
 * **Syntax**: `Data.getAllFor(component)`
-* **Returns**: `Map.<(HTMLElement\|Element), Object>` - all the component instances  
+* **Returns**: `Map.<(HTMLElement|Element), Object>` - all the component instances  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -299,12 +338,12 @@ Returns all instances for specified component.
 Returns the instance associated with the target.
 
 * **Kind**: static method of [`Data`](#Data)  
-* **Syntax**: `Data.get(target, component, instance)`
+* **Syntax**: `Data.get(target, component)`
 * **Returns**: `Object` - the component instance  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
+| target | `HTMLElement` | `Element` | `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
 
 
@@ -317,12 +356,64 @@ Removes web components data.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
+| target | `HTMLElement` | `Element` | `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
 
 
+### dispatchEvent
+Shortie for the `Element.dispatchEvent()` method.
+
+* **Kind**: global function  
+* **Syntax**: `dispatchEvent(element, event)`
+* **Returns**: `void`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` | `Element` | is the target |
+| event | `Event` | is the `Event` object |
+
+
+
+### distinct
+JavaScript `Array` distinct, useful for filtering `Array` duplicate items.
+
+* **Kind**: global function  
+* **Syntax**: `distinct(value, index, self)`
+* **See**: https://codeburst.io/javascript-array-distinct-5edc93501dc4  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| value | `any` | array item value |
+| index | `number` | array item index |
+| self | `any` | a clone of the item |
+
+
+### Float32ArrayFrom
+Shortie for `Float32Array.from()` static method.
+
+* **Kind**: global function  
+* **Syntax**: `Float32ArrayFrom(arr)`
+* **Returns**: `Float32Array`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| arr | `Array.<any>` | `HTMLCollection` | `NodeList` | array-like iterable object |
+
+
+### Float64ArrayFrom
+Shortie for `Float64Array.from()` static method.
+
+* **Kind**: global function  
+* **Syntax**: `Float64ArrayFrom(arr)`
+* **Returns**: `Float64Array`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| arr | `Array.<any>` | `HTMLCollection` | `NodeList` | array-like iterable object |
+
+
 ### getInstance
-An shortie alias for [`Data.get`](#Data.get).
+A shortie alias for [`Data.get`](#Data.get).
 
 * **Kind**: global constant  
 * **Syntax**: `getInstance(target, component)`
@@ -330,13 +421,68 @@ An shortie alias for [`Data.get`](#Data.get).
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
+| target | `HTMLElement` | `Element` | `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
+
+
+### noop()
+A generic function with empty body. Usually looks like `() => {}`.
+* **Kind**: global function  
+
+
+### ObjectAssign
+Shortie for `Object.assign()` static method.
+
+* **Kind**: global function  
+* **Syntax**: `ObjectAssign(object, source)`
+* **Returns**: `Object`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| object | `Object` | a target object |
+| source | `Object` | a source object |
+
+
+### ObjectKeys
+Shortie for `Object.keys()` static method.
+
+* **Kind**: global function  
+* **Syntax**: `ObjectKeys(object, source)`
+* **Returns**: `Array<string>`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| object | `Object` | a target object |
+
+
+### ObjectValues(obj) ⇒ `Array.<any>`
+Shortie for `Object.values()` static method.
+
+* **Kind**: global function  
+* **Syntax**: `ObjectValues(object, source)`
+* **Returns**: `Array<any>` 
+
+| Param | Type | Description |
+| --- | --- | --- |
+| object | `Object` | a target object |
 
 
 ### passiveHandler
 A global namespace for most scroll event listeners, an object with `passive`: *true* value.
-**Kind**: global constant  
+* **Kind**: global constant  
+
+
+### setElementStyle
+Shortie for multiple uses of `HTMLElement.style.propertyName` method.
+
+* **Kind**: global function  
+* **Syntax**: `setElementStyle(element, styles)`
+* **Returns**: `void`
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` | `Element` | target element |
+| styles | `Partial.<CSSStyleDeclaration>` | An object with multiple style rules. EG: `{ margin: 1rem; display: inline; } ` |
 
 
 ### Timer
@@ -354,7 +500,7 @@ Sets a new timeout timer for an element, or element -> key association.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
+| target | `HTMLElement` | `Element` | `string` | target element or selector |
 | callback | `ReturnType.<TimerHandler>` | the callback |
 | delay | `number` | the execution delay |
 | key | `string` | a unique key |
@@ -369,7 +515,7 @@ Returns the timer associated with the target.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
+| target | `HTMLElement` | `Element` | `string` | target element or selector |
 | key | `string` | a unique |
 
 
@@ -382,164 +528,28 @@ Clears the element's timer.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element |
+| target | `HTMLElement` | `Element` | `string` | target element or selector |
 | key | `string` | a unique key |
 
 
-### ArrayFrom(arr) ⇒ `Array.<any>`
-Shortie for `Array.from()` static method.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| arr | `Array.<any>` \| `HTMLCollection` \| `NodeList` \| `Map.<any, any>` | array-like iterable object |
-
-<a name="createElement"></a>
-
-### createElement(param) ⇒ `HTMLElement`
-Add an event listener to an eligible target and remove it once callback is called.
-
-**Kind**: global function
-**Returns**: `HTMLElement`  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| param | Record.<string, string> \| string | `tagName` or object |
-
-<a name="createElementNS"></a>
-
-### createElementNS(param) ⇒ `HTMLElement`
-Add an event listener to an eligible target and remove it once callback is called.
-
-**Kind**: global function
-**Returns**: `HTMLElement`  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| namespace | string | `namespaceURI` to associate with the newly created `HTMLElement` |
-| param | Record.<string, string> \| string | `tagName` or object |
-
-
-<a name="dispatchEvent"></a>
-
-### dispatchEvent(element, event)
-Shortie for the `Element.dispatchEvent(Event)` method.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| element | `HTMLElement` \| `Element` | is the target |
-| event | `Event` | is the `Event` object |
-
-<a name="distinct"></a>
-
-### distinct(value, index, self) ⇒ `boolean`
-JavaScript `Array` distinct.
-
-**Kind**: global function  
-**See**: https://codeburst.io/javascript-array-distinct-5edc93501dc4  
-
-| Param | Type |
-| --- | --- |
-| value | `any` | 
-| index | `number` | 
-| self | `any` | 
-
-<a name="Float32ArrayFrom"></a>
-
-### Float32ArrayFrom(arr) ⇒ `Float32Array`
-Shortie for `Float32Array.from()` static method.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| arr | `Array.<any>` \| `HTMLCollection` \| `NodeList` | array-like iterable object |
-
-<a name="Float64ArrayFrom"></a>
-
-### Float64ArrayFrom(arr) ⇒ `Float64Array`
-Shortie for `Float64Array.from()` static method.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| arr | `Array.<any>` \| `HTMLCollection` \| `NodeList` | array-like iterable object |
-
-<a name="noop"></a>
-
-### noop()
-A generic function with empty body.
-
-**Kind**: global function  
-<a name="ObjectAssign"></a>
-
-### ObjectAssign(obj, source)
-Shortie for `Object.assign()` static method.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| obj | `Object` | a target object |
-| source | `Object` | a source object |
-
-<a name="ObjectKeys"></a>
-
-### ObjectKeys(obj) ⇒ `Array.<string>`
-Shortie for `Object.keys()` static method.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| obj | `Object` | a target object |
-
-<a name="ObjectValues"></a>
-
-### ObjectValues(obj) ⇒ `Array.<any>`
-Shortie for `Object.values()` static method.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| obj | `Object` | a target object |
-
-<a name="setElementStyle"></a>
-
-### setElementStyle(element, styles)
-Shortie for multiple uses of `HTMLElement.style.propertyName` method.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| element | `HTMLElement` \| `Element` | target element |
-| styles | `Partial.<CSSStyleDeclaration>` | attribute value |
-
-<a name="toLowerCase"></a>
-
-### toLowerCase(source) ⇒ `string`
+### toLowerCase
 Shortie for `String.toLowerCase()`.
 
-**Kind**: global function  
-**Returns**: `string` - lowercase output string  
+* **Kind**: global function  
+* **Syntax**: `toLowerCase(source)`
+* **Returns**: `string` - lowercase output string  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | source | `string` | input string |
 
-<a name="toUpperCase"></a>
 
-### toUpperCase(source) ⇒ `string`
+### toUpperCase
 Shortie for `String.toUpperCase()`.
 
-**Kind**: global function  
-**Returns**: `string` - uppercase output string  
+* **Kind**: global function  
+* **Syntax**: `toUpperCase(source)`
+* **Returns**: `string` - uppercase output string  
 
 | Param | Type | Description |
 | --- | --- | --- |
