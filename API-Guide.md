@@ -455,6 +455,7 @@ Utility to normalize web component options.
 * **Kind**: global constant  
 * **Syntax**: `normalizeOptions(element, defaultOps, inputOps, namespace)`
 * **Returns**: `object` - the normalized component options 
+* **See**: https://github.com/thednp/bootstrap.native/blob/master/src/components/base-component.js  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -462,7 +463,6 @@ Utility to normalize web component options.
 | defaultOps | `object` | the component's default options |
 | inputOps | `object` | the component's instance options |
 | namespace | `string` | the component's namespace designation |
-
 
 
 ### noop()
@@ -506,6 +506,18 @@ Shortie for `Object.values()` static method.
 | --- | --- | --- |
 | object | `object` | a target object |
 
+
+### OriginalEvent
+Returns a namespaced `CustomEvent` specific to a web component and enables adding additional event properties.
+
+* **Kind**: global function  
+* **Syntax**: `OriginalEvent(EventType, config)`
+* **Returns**: `CustomEvent` a new namespaced event
+
+| Param | Type | Description |
+| --- | --- | --- |
+| EventType | `string` | the custom event name |
+| config | `object` | additional event properties specific to a web component, usually `relatedTarget` and other properties |
 
 ### passiveHandler
 A global namespace for most scroll event listeners, an object with `passive`: *true* value.
