@@ -12,7 +12,7 @@ Shortie for the `HTMLElement.getAttribute()` method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -26,7 +26,7 @@ Shortie for the `HTMLElement.getAttributeNS()` method.
 | Param | Type | Description |
 | --- | --- | --- |
 | namespace | `string` | attribute namespace |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -39,7 +39,7 @@ Shortie for the `HTMLElement.hasAttribute()` method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -53,7 +53,7 @@ Shortie for the `HTMLElement.hasAttributeNS()` method.
 | Param | Type | Description |
 | --- | --- | --- |
 | namespace | `string` | attribute namespace |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | attribute | `string` | attribute name |
 
 ### removeAttribute
@@ -65,7 +65,7 @@ Shortie for `HTMLElement.removeAttribute()` method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -79,7 +79,7 @@ Shortie for `HTMLElement.removeAttributeNS()` method.
 | Param | Type | Description |
 | --- | --- | --- |
 | namespace | `string` | attribute namespace |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -92,7 +92,7 @@ Shortie for `HTMLElement.setAttribute()` method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | attribute | `string` | attribute name |
 | value | `string` | attribute value |
 
@@ -107,7 +107,7 @@ Shortie for `SVGElement.setAttributeNS()` method.
 | Param | Type | Description |
 | --- | --- | --- |
 | namespace | `string` | attribute namespace |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | att | `string` | attribute name |
 | value | `string` | attribute value |
 
@@ -187,7 +187,7 @@ Add class name to `HTMLElement.classList`.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | className | `string` | the `className` to add |
 
 
@@ -200,7 +200,7 @@ Check class in `HTMLElement.classList`.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | className | `string` | the `className` to check |
 
 
@@ -213,7 +213,7 @@ Remove class from `HTMLElement.classList`.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | className | `string` | the `className` to remove |
 
 ## Event (src/event)
@@ -228,7 +228,7 @@ Add event listener to an eligible event target.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | `Document` | `Window` | target element |
+| element | `HTMLElement` \| `Element` \| `Document` \| `Window` | target element |
 | eventName | `string` | the name of the event |
 | listener | `EventListener` | the event listener |
 | options | `AddEventListenerOptions` | `boolean` | event listener options |
@@ -243,7 +243,7 @@ Remove event listener from event target.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | `Document` | `Window` | target element |
+| element | `HTMLElement` \| `Element` \| `Document` \| `Window` | target element |
 | eventName | `string` | the name of the event |
 | listener | `EventListener` | the event listener |
 | options | `AddEventListenerOptions` | `boolean` | event listener options |
@@ -257,7 +257,7 @@ Add an event listener to an eligible target and remove it once the listener is c
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | `Document` | `Window` | the target element or node |
+| element | `HTMLElement` \| `Element` \| `Document` \| `Window` | the target element or node |
 | eventName | `string` | the name of the event |
 | listener | `EventListener` | the event listener |
 | options | `AddEventListenerOptions` | `boolean` | event listener options |
@@ -274,7 +274,7 @@ Shortie for `Array.from()` static method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| array | `Array.<any>` | `HTMLCollection` | `NodeList` | `Map.<any, any>` | array-like iterable object |
+| array | `Array.<any>` \| `HTMLCollection` \| `NodeList` \| `Map.<any, any>` | array-like iterable object |
 
 
 ### createElement
@@ -317,7 +317,7 @@ Sets web components data.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` | `Element` | `string` | target element or selector |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
 | instance | `Object` | the component instance |
 
@@ -343,7 +343,7 @@ Returns the instance associated with the target.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` | `Element` | `string` | target element or selector |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
 
 
@@ -356,7 +356,7 @@ Removes web components data.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` | `Element` | `string` | target element or selector |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
 
 
@@ -369,7 +369,7 @@ Shortie for the `Element.dispatchEvent()` method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | is the target |
+| element | `HTMLElement` \| `Element` | is the target |
 | event | `Event` | is the `Event` object |
 
 
@@ -387,6 +387,32 @@ JavaScript `Array` distinct, useful for filtering `Array` duplicate items.
 | self | `any` | a clone of the item |
 
 
+### emulateAnimationEnd
+Utility to make sure callbacks are consistently called when keyframe animation ends. There is also a version for legacy browsers.
+
+* **Kind**: global function  
+* **Syntax**: `emulateAnimationEnd(element, handler)`
+* **Returns**: `void` 
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | is the target |
+| handler | `function` | is your regular `(event) => {}` event listener callback |
+
+
+### emulateTransitionEnd
+Utility to make sure callbacks are consistently called when transition ends. There is also a version for legacy browsers.
+
+* **Kind**: global function  
+* **Syntax**: `emulateTransitionEnd(element, handler)`
+* **Returns**: `void` 
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | is the target |
+| handler | `function` | is your regular `(event) => {}` event listener callback |
+
+
 ### Float32ArrayFrom
 Shortie for `Float32Array.from()` static method.
 
@@ -396,7 +422,7 @@ Shortie for `Float32Array.from()` static method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| arr | `Array.<any>` | `HTMLCollection` | `NodeList` | array-like iterable object |
+| arr | `Array.<any>` \| `HTMLCollection` \| `NodeList` | array-like iterable object |
 
 
 ### Float64ArrayFrom
@@ -408,7 +434,7 @@ Shortie for `Float64Array.from()` static method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| arr | `Array.<any>` | `HTMLCollection` | `NodeList` | array-like iterable object |
+| arr | `Array.<any>` \| `HTMLCollection` \| `NodeList` | array-like iterable object |
 
 
 ### getInstance
@@ -420,7 +446,7 @@ A shortie alias for [`Data.get`](#Data.get).
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` | `Element` | `string` | target element or selector |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
 
 
@@ -480,7 +506,7 @@ Shortie for multiple uses of `HTMLElement.style.propertyName` method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` | `Element` | target element |
+| element | `HTMLElement` \| `Element` | target element |
 | styles | `Partial.<CSSStyleDeclaration>` | An object with multiple style rules. EG: `{ margin: 1rem; display: inline; } ` |
 
 
@@ -499,7 +525,7 @@ Sets a new timeout timer for an element, or element -> key association.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` | `Element` | `string` | target element or selector |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | callback | `ReturnType.<TimerHandler>` | the callback |
 | delay | `number` | the execution delay |
 | key | `string` | a unique key |
@@ -514,7 +540,7 @@ Returns the timer associated with the target.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` | `Element` | `string` | target element or selector |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | key | `string` | a unique |
 
 
@@ -527,7 +553,7 @@ Clears the element's timer.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` | `Element` | `string` | target element or selector |
+| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | key | `string` | a unique key |
 
 
