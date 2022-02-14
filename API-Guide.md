@@ -433,7 +433,7 @@ Add an event listener to an eligible target and remove it once callback is calle
 
 | Param | Type | Description |
 | --- | --- | --- |
-| param | Record<string, string> \| string | `tagName` or object |
+| param | Record.&lt;string, string&gt; \| string | `tagName` or object |
 
 <a name="createElementNS"></a>
 
@@ -446,7 +446,7 @@ Add an event listener to an eligible target and remove it once callback is calle
 | Param | Type | Description |
 | --- | --- | --- |
 | namespace | string | `namespaceURI` to associate with the newly created `HTMLElement` |
-| param | Record<string, string> \| string | `tagName` or object |
+| param | Record.&lt;string, string&gt; \| string | `tagName` or object |
 
 
 <a name="dispatchEvent"></a>
