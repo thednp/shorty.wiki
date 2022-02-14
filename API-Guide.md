@@ -319,7 +319,7 @@ Sets web components data.
 | --- | --- | --- |
 | target | `HTMLElement` \| `Element` \| `string` | target element or selector |
 | component | `string` | the component's name or a unique key |
-| instance | `Object` | the component instance |
+| instance | `object` | the component instance |
 
 
 #### Data.getAllFor
@@ -339,7 +339,7 @@ Returns the instance associated with the target.
 
 * **Kind**: static method of [`Data`](#Data)  
 * **Syntax**: `Data.get(target, component)`
-* **Returns**: `Object` - the component instance  
+* **Returns**: `object` - the component instance  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -437,17 +437,32 @@ Shortie for `Float64Array.from()` static method.
 | arr | `Array.<any>` \| `HTMLCollection` \| `NodeList` | array-like iterable object |
 
 
-### getInstance
-A shortie alias for [`Data.get`](#Data.get).
+### focus
+Shortie for `Element.focus()` method.
 
-* **Kind**: global constant  
-* **Syntax**: `getInstance(target, component)`
-* **Returns**: `Object` - the component instance 
+* **Kind**: global function  
+* **Syntax**: `focus(element)`
+* **Returns**: `void`
 
 | Param | Type | Description |
 | --- | --- | --- |
-| target | `HTMLElement` \| `Element` \| `string` | target element or selector |
-| component | `string` | the component's name or a unique key |
+| element | `HTMLElement` \| `Element` | target element |
+
+
+### normalizeOptions
+Utility to normalize web component options.
+
+* **Kind**: global constant  
+* **Syntax**: `normalizeOptions(element, defaultOps, inputOps, namespace)`
+* **Returns**: `object` - the normalized component options 
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | target element |
+| defaultOps | `object` | the component's default options |
+| inputOps | `object` | the component's instance options |
+| namespace | `string` | the component's namespace designation |
+
 
 
 ### noop()
@@ -460,12 +475,12 @@ Shortie for `Object.assign()` static method.
 
 * **Kind**: global function  
 * **Syntax**: `ObjectAssign(object, source)`
-* **Returns**: `Object`
+* **Returns**: `object`
 
 | Param | Type | Description |
 | --- | --- | --- |
-| object | `Object` | a target object |
-| source | `Object` | a source object |
+| object | `object` | a target object |
+| source | `object` | a source object |
 
 
 ### ObjectKeys
@@ -477,7 +492,7 @@ Shortie for `Object.keys()` static method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| object | `Object` | a target object |
+| object | `object` | a target object |
 
 
 ### ObjectValues
@@ -489,7 +504,7 @@ Shortie for `Object.values()` static method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| object | `Object` | a target object |
+| object | `object` | a target object |
 
 
 ### passiveHandler
