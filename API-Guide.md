@@ -263,6 +263,236 @@ Add an event listener to an eligible target and remove it once the listener is c
 | options | `AddEventListenerOptions` | `boolean` | event listener options |
 
 
+## is (src/is)
+
+## isArray
+Shortie for `Array.isArray()` static method.
+
+* **Kind**: global function  
+* **Syntax**: `isArray(array)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| array | `any` | array-like iterable object |
+
+
+## isCustomElement
+Checks if an object is a `CustomElement` instance.
+
+* **Kind**: global function  
+* **Syntax**: `isCustomElement(element)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `any` | the target element |
+
+
+## isDocument
+Checks if an object is a `Document` instance.
+
+* **Kind**: global function  
+* **Syntax**: `isDocument(element)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `any` | the target element |
+
+
+## isElement
+Checks if an object is an `Element` instance.
+
+* **Kind**: global function  
+* **Syntax**: `isElement(element)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `any` | the target element |
+
+
+## isElementInScrollRange
+Utility to determine if an `HTMLElement` is partially visible in viewport.
+
+* **Kind**: global function  
+* **Syntax**: `isElementInScrollRange(element)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | target element |
+
+
+## isElementInViewport
+Utility to determine if an `HTMLElement` is fully visible in the viewport.
+
+* **Kind**: global function  
+* **Syntax**: `isElementInViewport(element)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | target element |
+
+
+## isElementsArray
+Checks if an object is an `Array` in which all items are `Element` or `HTMLElement`.
+
+* **Kind**: global function  
+* **Syntax**: `isElementsArray(object)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| object | `any` | the target object |
+
+
+## isFunction
+Checks if an object is a `Function` instance.
+
+* **Kind**: global function  
+* **Syntax**: `isFunction(object)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| object | `any` | the target object |
+
+
+## isHTMLCollection
+Checks if an object is an `HTMLCollection` instance.
+
+* **Kind**: global function 
+* **Syntax**: `isHTMLCollection(object)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| object | `any` | the target object |
+
+
+## isHTMLElement
+Checks if an element is an `HTMLElement` instance.
+
+* **Kind**: global function  
+* **Syntax**: `isHTMLElement(element)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `any` | the target object |
+
+
+## isHTMLImageElement
+Check if a target element is an `<img>`.
+
+* **Kind**: global function  
+* **Syntax**: `isHTMLImageElement(element)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `any` | the target element |
+
+
+## isMedia
+Checks if an element is an `<svg>` (or any type of SVG element), `<img>` or `<video>`.
+
+* **Kind**: global function  
+* **Syntax**: `isMedia(element)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `any` | the target element |
+
+
+## isNode
+Checks if an object is a `Node` instance.
+
+* **Kind**: global function  
+* **Syntax**: `isNode(node)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | `any` | the target object |
+
+
+## isNodeList
+Checks if an object is a `NodeList`.
+
+* **Kind**: global function 
+* **Syntax**: `isNodeList(object)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| object | `any` | the target object |
+
+
+## isRTL
+Checks if a page is Right To Left Language.
+
+* **Kind**: global function  
+* **Syntax**: `isRTL(node)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | `Node` \| `HTMLElement` \| `Element` | the target element to look at it's containing `<html>` parent's `dir` attribute value |
+
+
+## isShadowRoot
+Check if target is a `ShadowRoot` instance.
+
+* **Kind**: global function  
+* **Syntax**: `isShadowRoot(node)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | `any` | target |
+
+
+## isString
+Shortie for `typeof SOMETHING === string` comparison.
+
+* **Kind**: global function
+* **Syntax**: `isString(str)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| str | `any` | array-like iterable object |
+
+
+## isSVGElement
+Check if an element is an `<svg>` or any other SVG element.
+
+* **Kind**: global function  
+* **Syntax**: `isSVGElement(element)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `any` | the target element |
+
+
+## isTableElement
+Check if a target element is a `<table>`, `<td>` or `<th>`.
+
+* **Kind**: global function  
+* **Syntax**: `isTableElement(element)`
+* **Returns**: `boolean` - the query result  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `any` | the target element |
+
+
 ## Miscellaneous (src/misc)
 
 ### ArrayFrom
