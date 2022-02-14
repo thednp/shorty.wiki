@@ -265,7 +265,7 @@ Add an event listener to an eligible target and remove it once the listener is c
 
 ## is (src/is)
 
-## isArray
+### isArray
 Shortie for `Array.isArray()` static method.
 
 * **Kind**: global function  
@@ -277,7 +277,7 @@ Shortie for `Array.isArray()` static method.
 | array | `any` | array-like iterable object |
 
 
-## isCustomElement
+### isCustomElement
 Checks if an object is a `CustomElement` instance.
 
 * **Kind**: global function  
@@ -289,7 +289,7 @@ Checks if an object is a `CustomElement` instance.
 | element | `any` | the target element |
 
 
-## isDocument
+### isDocument
 Checks if an object is a `Document` instance.
 
 * **Kind**: global function  
@@ -301,7 +301,7 @@ Checks if an object is a `Document` instance.
 | element | `any` | the target element |
 
 
-## isElement
+### isElement
 Checks if an object is an `Element` instance.
 
 * **Kind**: global function  
@@ -313,7 +313,7 @@ Checks if an object is an `Element` instance.
 | element | `any` | the target element |
 
 
-## isElementInScrollRange
+### isElementInScrollRange
 Utility to determine if an `HTMLElement` is partially visible in viewport.
 
 * **Kind**: global function  
@@ -325,7 +325,7 @@ Utility to determine if an `HTMLElement` is partially visible in viewport.
 | element | `HTMLElement` \| `Element` | target element |
 
 
-## isElementInViewport
+### isElementInViewport
 Utility to determine if an `HTMLElement` is fully visible in the viewport.
 
 * **Kind**: global function  
@@ -337,7 +337,7 @@ Utility to determine if an `HTMLElement` is fully visible in the viewport.
 | element | `HTMLElement` \| `Element` | target element |
 
 
-## isElementsArray
+### isElementsArray
 Checks if an object is an `Array` in which all items are `Element` or `HTMLElement`.
 
 * **Kind**: global function  
@@ -349,7 +349,7 @@ Checks if an object is an `Array` in which all items are `Element` or `HTMLEleme
 | object | `any` | the target object |
 
 
-## isFunction
+### isFunction
 Checks if an object is a `Function` instance.
 
 * **Kind**: global function  
@@ -361,7 +361,7 @@ Checks if an object is a `Function` instance.
 | object | `any` | the target object |
 
 
-## isHTMLCollection
+### isHTMLCollection
 Checks if an object is an `HTMLCollection` instance.
 
 * **Kind**: global function 
@@ -373,7 +373,7 @@ Checks if an object is an `HTMLCollection` instance.
 | object | `any` | the target object |
 
 
-## isHTMLElement
+### isHTMLElement
 Checks if an element is an `HTMLElement` instance.
 
 * **Kind**: global function  
@@ -385,7 +385,7 @@ Checks if an element is an `HTMLElement` instance.
 | element | `any` | the target object |
 
 
-## isHTMLImageElement
+### isHTMLImageElement
 Check if a target element is an `<img>`.
 
 * **Kind**: global function  
@@ -397,7 +397,7 @@ Check if a target element is an `<img>`.
 | element | `any` | the target element |
 
 
-## isMedia
+### isMedia
 Checks if an element is an `<svg>` (or any type of SVG element), `<img>` or `<video>`.
 
 * **Kind**: global function  
@@ -409,7 +409,7 @@ Checks if an element is an `<svg>` (or any type of SVG element), `<img>` or `<vi
 | element | `any` | the target element |
 
 
-## isNode
+### isNode
 Checks if an object is a `Node` instance.
 
 * **Kind**: global function  
@@ -421,7 +421,7 @@ Checks if an object is a `Node` instance.
 | node | `any` | the target object |
 
 
-## isNodeList
+### isNodeList
 Checks if an object is a `NodeList`.
 
 * **Kind**: global function 
@@ -433,7 +433,7 @@ Checks if an object is a `NodeList`.
 | object | `any` | the target object |
 
 
-## isRTL
+### isRTL
 Checks if a page is Right To Left Language.
 
 * **Kind**: global function  
@@ -445,7 +445,7 @@ Checks if a page is Right To Left Language.
 | node | `Node` \| `HTMLElement` \| `Element` | the target element to look at it's containing `<html>` parent's `dir` attribute value |
 
 
-## isShadowRoot
+### isShadowRoot
 Check if target is a `ShadowRoot` instance.
 
 * **Kind**: global function  
@@ -457,7 +457,7 @@ Check if target is a `ShadowRoot` instance.
 | node | `any` | target |
 
 
-## isString
+### isString
 Shortie for `typeof SOMETHING === string` comparison.
 
 * **Kind**: global function
@@ -469,7 +469,7 @@ Shortie for `typeof SOMETHING === string` comparison.
 | str | `any` | array-like iterable object |
 
 
-## isSVGElement
+### isSVGElement
 Check if an element is an `<svg>` or any other SVG element.
 
 * **Kind**: global function  
@@ -481,7 +481,7 @@ Check if an element is an `<svg>` or any other SVG element.
 | element | `any` | the target element |
 
 
-## isTableElement
+### isTableElement
 Check if a target element is a `<table>`, `<td>` or `<th>`.
 
 * **Kind**: global function  
