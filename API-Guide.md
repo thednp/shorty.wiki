@@ -5,7 +5,7 @@ Shortie for the `HTMLElement.getAttribute()` method.
 
 * **Syntax**: `getAttribute(element, attribute)`
 * **Kind**: global function  
-* **Returns**: `string`
+* **Returns**: `string` \| `null`
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Shortie for the `HTMLElement.getAttributeNS()` method.
 
 * **Syntax**: `getAttributeNS(namespace, element, attribute)`
 * **Kind**: global function  
-* **Returns**: `string`
+* **Returns**: `string` \| `null`
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ Shortie for the `HTMLElement.hasAttributeNS()` method.
 | element | `HTMLElement` \| `Element` | target element |
 | attribute | `string` | attribute name |
 
-### removeAttribute(element, attribute)
+### removeAttribute
 Shortie for `HTMLElement.removeAttribute()` method.
 
 * **Kind**: global function  
@@ -175,65 +175,67 @@ A global `boolean` for CSS3 transition support.
 ## Class (src/class)
 
 
-### addClass(element, [className]) ⇒ `void`
+### addClass
 Add class name to `HTMLElement.classList`.
 
-**Kind**: global function
-**Returns**: `void`  
+* **Kind**: global function
+* **Syntax**: `addClass(element, className)`
+* **Returns**: `void`  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | element | `HTMLElement` \| `Element` | target element |
-| [className] | `string` | the `className` to add |
+| className | `string` | the `className` to add |
 
-<a name="hasClass"></a>
 
 ### hasClass(element, [className]) ⇒ `boolean`
 Check class in `HTMLElement.classList`.
 
-**Kind**: global function
-**Returns**: `boolean` - the query result
+* **Kind**: global function
+* **Syntax**: `hasClass(element, className)`
+* **Returns**: `boolean` - the query result
 
 | Param | Type | Description |
 | --- | --- | --- |
 | element | `HTMLElement` \| `Element` | target element |
-| [className] | `string` | the `className` to check |
+| className | `string` | the `className` to check |
 
-<a name="removeClass"></a>
 
 ### removeClass
 Remove class from `HTMLElement.classList`.
 
-**Kind**: global function
-**Returns**: `void`  
+* **Kind**: global function
+* **Syntax**: `removeClass(element, className)`
+* **Returns**: `void`  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | element | `HTMLElement` \| `Element` | target element |
-| [className] | `string` | the `className` to remove |
+| className | `string` | the `className` to remove |
 
 ## Event (src/event)
-<a name="on"></a>
 
-### on(element, [eventName], listener, options) ⇒ `void`
+
+### on
 Add event listener to an eligible event target.
 
-**Kind**: global function
-**Returns**: `void`  
+* **Kind**: global function
+* **Syntax**: `on(element, eventName, listener, options)`
+* **Returns**: `void`  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | element | `HTMLElement` \| `Element` \| `Document` \| `Window` | target element |
-| [eventName] | `string` | the name of the event |
+| eventName | `string` | the name of the event |
 | listener | `EventListener` | the event listener |
 | options | `AddEventListenerOptions` \| `boolean` | event listener options |
 
-<a name="off"></a>
 
-### off(element, [eventName], listener, options) ⇒ `void`
+### off
 Remove event listener from event target.
 
-**Kind**: global function
+* **Kind**: global function
+* **Syntax**: `off(element, eventName, listener, options)`
 **Returns**: `void`  
 
 | Param | Type | Description |
@@ -247,7 +249,7 @@ Remove event listener from event target.
 Add an event listener to an eligible target and remove it once the listener is called.
 
 **Kind**: global function
-**Syntax**: `one(element, eventName, listener, options) ⇒ void`
+**Syntax**: `one(element, eventName, listener, options)`
 **Returns**: `void`  
 
 | Param | Type | Description |
@@ -258,6 +260,7 @@ Add an event listener to an eligible target and remove it once the listener is c
 | options | `AddEventListenerOptions` \| `boolean` | event listener options |
 
 ## Miscellaneous (src/misc)
+
 ### Data
 An interface for web components background data.
 
