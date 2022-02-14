@@ -425,7 +425,7 @@ Shortcut for `Array.from()` static method.
 
 <a name="createElement"></a>
 
-### createElement(param) ⇒ <code>HTMLElement</code>
+## createElement(param) ⇒ <code>HTMLElement</code>
 Add an event listener to an eligible target and remove it once callback is called.
 
 **Kind**: global function
@@ -437,7 +437,7 @@ Add an event listener to an eligible target and remove it once callback is calle
 
 <a name="createElementNS"></a>
 
-### createElementNS(param) ⇒ <code>HTMLElement</code>
+## createElementNS(param) ⇒ <code>HTMLElement</code>
 Add an event listener to an eligible target and remove it once callback is called.
 
 **Kind**: global function
