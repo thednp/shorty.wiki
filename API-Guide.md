@@ -289,7 +289,7 @@ Add an event listener to an eligible target and remove it once callback is calle
 | param | Record.<string, string> | string | `tagName` or configuration object |
 
 
-### createElementNS(param) ⇒ `HTMLElement`
+### createElementNS
 Add an event listener to an eligible target and remove it once callback is called.
 
 * **Kind**: global function
@@ -373,7 +373,6 @@ Shortie for the `Element.dispatchEvent()` method.
 | event | `Event` | is the `Event` object |
 
 
-
 ### distinct
 JavaScript `Array` distinct, useful for filtering `Array` duplicate items.
 
@@ -455,7 +454,7 @@ Shortie for `Object.keys()` static method.
 | object | `Object` | a target object |
 
 
-### ObjectValues(obj) ⇒ `Array.<any>`
+### ObjectValues
 Shortie for `Object.values()` static method.
 
 * **Kind**: global function  
