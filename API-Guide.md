@@ -263,6 +263,199 @@ Add an event listener to an eligible target and remove it once the listener is c
 | options | `AddEventListenerOptions` | `boolean` | event listener options |
 
 
+## get (src/get)
+
+### getBoundingClientRect(element, includeScale)
+Returns the bounding client rect of a target `HTMLElement`.
+
+* **Kind**: global function  
+* **Syntax**: `getBoundingClientRect(element, includeScale)`
+* **Returns**: `object` containing `{ width, height, top, right, bottom, left, x, y}` properties as numbers  
+* **See**: https://github.com/floating-ui/floating-ui  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | the target element |
+| includeScale | `boolean` | when *true*, the target scale is also computed |
+
+
+### getDocument
+Returns the `Document` or the `#document` element. When *node* parameter is provided, it will return the parent document of that particular node.
+
+* **Kind**: global function  
+* **Syntax**: `getDocument(node)`
+* **Returns**: `Document`
+* **See**: https://github.com/floating-ui/floating-ui  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | `Node` \| `HTMLElement` \| `Element` | the target element or node |
+
+
+### getDocumentBody
+Returns the `document.body` or the `<body>` element. When *node* parameter is provided, it will return the parent body of that particular node.
+
+* **Kind**: global function  
+* **Syntax**: `getDocumentBody(node)`
+* **Returns**: `HTMLBodyElement`  
+* **See**: https://github.com/floating-ui/floating-ui  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | `Node` \| `HTMLElement` \| `Element` | the target element or node |
+
+
+### getDocumentElement
+Returns the `document.documentElement` or the `<html>` element. When *node* parameter is provided, it will return the parent `<html>` of that particular node.
+
+* **Kind**: global function  
+* **Syntax**: `getDocumentElement(node)`
+* **Returns**: `HTMLHtmlElement`  
+* **See**: https://github.com/floating-ui/floating-ui  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | `Node` \| `HTMLElement` \| `Element` | the target element or node |
+
+
+### getDocumentHead
+Returns the `document.head` or the `<head>` element. When *node* parameter is provided, it will return the `<head>` element of the parent `Document` which contains that particular node.
+
+* **Kind**: global function  
+* **Syntax**: `getDocumentHead(node)`
+* **Returns**: `HTMLHeadElement`  
+* **See**: https://github.com/floating-ui/floating-ui  
+
+
+### getElementAnimationDelay
+Utility to get the computed `animationDelay` from a target element in miliseconds. There is also a version of this utility for legacy browsers.
+
+* **Kind**: global function  
+* **Syntax**: `getElementAnimationDelay(element)`
+* **Returns**: `number` - the delay value in miliseconds
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | the target element |
+
+
+### getElementAnimationDuration
+Utility to get the computed `animationDuration` from a target element in miliseconds. There is also a version of this utility for legacy browsers.
+
+* **Kind**: global function  
+* **Syntax**: `getElementAnimationDuration(element)`
+* **Returns**: `number` - the duration value in miliseconds
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | the target element |
+
+
+### getElementStyle
+Shortie for `window.getComputedStyle(element).propertyName` static method.
+
+* **Kind**: global function  
+* **Syntax**: `getElementStyle(element, property)`
+* **Returns**: `string` - the property value
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | the target element |
+| property | `string` | the property name |
+
+
+### getElementTransitionDelay
+Utility to get the computed `transitionDelay` from a target element in miliseconds. There is also a version of this utility for legacy browsers.
+
+* **Kind**: global function  
+* **Syntax**: `getElementTransitionDelay(element)`
+* **Returns**: `number` - the delay value in miliseconds
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | the target element |
+
+
+### getElementTransitionDuration
+Utility to get the computed `transitionDuration` from a target element in miliseconds. There is also a version of this utility for legacy browsers.
+
+* **Kind**: global function  
+* **Syntax**: `getElementTransitionDuration(element)`
+* **Returns**: `number` - the duration value in miliseconds
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | the target element |
+
+
+### getNodeScroll
+Returns an `{x,y}` object with the target `HTMLElement` / `Node` scroll position.
+
+* **Kind**: global function  
+* **Syntax**: `getNodeScroll(element)`
+* **Returns**: `{x: number, y: number}` - the `{x,y}` values of the element scroll position
+* **See**: https://github.com/floating-ui/floating-ui
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` \| `Window` | the target element |
+
+
+### getParentNode
+Returns the `parentNode` of a target element, an utility that also goes through `ShadowRoot` instances.
+
+* **Kind**: global function  
+* **Syntax**: `getParentNode(element)`
+* **Returns**: `HTMLElement` | `Element` | `Node` - the parent `Element` / `Node`
+* **See**: https://github.com/floating-ui/floating-ui
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` \| `Node` | the target element |
+
+
+### getRectRelativeToOffsetParent
+Returns an `Element`'s rectangle relative to a given offset parent and its scroll position.
+
+* **Kind**: global function  
+* **Syntax**: `getRectRelativeToOffsetParent(element, offsetParent, scroll)`
+* **Returns**: `object` - the `{x, y, width, height}` representing the size and position of the target element
+* **See**: https://github.com/floating-ui/floating-ui
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | the target element |
+| offsetParent | `HTMLElement` \| `Element` | the `offsetParent` element |
+| scroll | `{x: number, y: number}` | the scroll position of the `offsetParent` element |
+
+
+### getUID
+Returns a unique identifier for Popover, Tooltip, ScrollSpy.
+
+* **Kind**: global function  
+* **Syntax**: `getUID(element, key)`
+* **Returns**: `number` a unique number associated with the target element and the designated identified key
+* **See**: https://github.com/thednp/bootstrap.native/blob/master/src/components/scrollspy-native.js
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | `HTMLElement` \| `Element` | the target element |
+| key | `string` | the identifier key |
+
+
+### getWindow
+Returns the `Window` element. When *node* parameter is provided, it will return the `Window` instance which contains that particular node.
+
+* **Kind**: global function  
+* **Syntax**: `getWindow(node)`
+* **Returns**: `Window` - the `globalThis` / `self` object  
+* **See**: https://github.com/floating-ui/floating-ui  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| node | `Node` \| `HTMLElement` \| `Element` | the target element or node |
+
+
 ## is (src/is)
 
 ### isArray
