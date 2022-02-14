@@ -1,6 +1,3 @@
-## Note
-This page is under construction.
-
 ## Attributes (src/attr)
 
 ### getAttribute
@@ -265,7 +262,7 @@ Add an event listener to an eligible target and remove it once the listener is c
 
 ## get (src/get)
 
-### getBoundingClientRect(element, includeScale)
+### getBoundingClientRect
 Returns the bounding client rect of a target `HTMLElement`.
 
 * **Kind**: global function  
