@@ -22,8 +22,8 @@ Shortie for the `HTMLElement.getAttributeNS()` method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| element | `HTMLElement` \| `Element` | target element |
 | namespace | `string` | attribute namespace |
+| element | `HTMLElement` \| `Element` | target element |
 | attribute | `string` | attribute name |
 
 
@@ -259,77 +259,74 @@ Add an event listener to an eligible target and remove it once the listener is c
 | listener | `EventListener` | the event listener |
 | options | `AddEventListenerOptions` \| `boolean` | event listener options |
 
+
 ## Miscellaneous (src/misc)
 
 ### Data
 An interface for web components background data.
 
-**Kind**: global constant  
-**See**: https://github.com/thednp/bootstrap.native/blob/master/src/components/base-component.js  
+* **Kind**: global constant  
+* **See**: https://github.com/thednp/bootstrap.native/blob/master/src/components/base-component.js  
 
-* [Data](#Data)
-    * [.set(target, component, instance)](#Data.set)
-    * [.getAllFor(component)](#Data.getAllFor) ⇒ `Map.&lt;(HTMLElement\|Element), Record.&lt;string, any&gt;&gt;`
-    * [.get(target, component)](#Data.get) ⇒ `Record.&lt;string, any&gt;`
-    * [.remove(target, component)](#Data.remove)
 
-<a name="Data.set"></a>
-
-### Data.set(target, component, instance)
+#### Data.set
 Sets web components data.
 
-**Kind**: static method of [`Data`](#Data)  
+* **Kind**: static method of [`Data`](#Data)  
+* **Syntax**: `Data.set(target, component, instance)`
+* **Returns**: `void`
 
 | Param | Type | Description |
 | --- | --- | --- |
 | target | `HTMLElement` \| `Element` \| `string` | target element |
 | component | `string` | the component's name or a unique key |
-| instance | `Record.&lt;string, any&gt;` | the component instance |
+| instance | `Object` | the component instance |
 
-<a name="Data.getAllFor"></a>
 
-### Data.getAllFor(component) ⇒ `Map.&lt;(HTMLElement\|Element), Record.&lt;string, any&gt;&gt;`
+#### Data.getAllFor
 Returns all instances for specified component.
 
-**Kind**: static method of [`Data`](#Data)  
-**Returns**: `Map.&lt;(HTMLElement\|Element), Record.&lt;string, any&gt;&gt;` - all the component instances  
+* **Kind**: static method of [`Data`](#Data)  
+* **Syntax**: `Data.getAllFor(component)`
+* **Returns**: `Map.<(HTMLElement\|Element), Object>` - all the component instances  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | component | `string` | the component's name or a unique key |
 
-<a name="Data.get"></a>
 
-### Data.get(target, component) ⇒ `Record.&lt;string, any&gt;`
+#### Data.get
 Returns the instance associated with the target.
 
-**Kind**: static method of [`Data`](#Data)  
-**Returns**: `Record.&lt;string, any&gt;` - the instance  
+* **Kind**: static method of [`Data`](#Data)  
+* **Syntax**: `Data.get(target, component, instance)`
+* **Returns**: `Object` - the component instance  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | target | `HTMLElement` \| `Element` \| `string` | target element |
 | component | `string` | the component's name or a unique key |
 
-<a name="Data.remove"></a>
 
-### Data.remove(target, component)
+#### Data.remove
 Removes web components data.
 
 **Kind**: static method of [`Data`](#Data)  
+* **Syntax**: `Data.remove(target, component)`
+* **Returns**: `void`
 
 | Param | Type | Description |
 | --- | --- | --- |
 | target | `HTMLElement` \| `Element` \| `string` | target element |
 | component | `string` | the component's name or a unique key |
 
-<a name="getInstance"></a>
 
-### getInstance : `SHORTER.getInstance.&lt;any&gt;`
-An alias for `Data.get()`.
+### getInstance
+An shortie alias for `Data.get()`.
 
 **Kind**: global constant  
-<a name="passiveHandler"></a>
+* **Syntax**: `getInstance(target, component)`
+* **Returns**: `Object` - the component instance  
 
 ### passiveHandler : `Partial.&lt;AddEventListenerOptions&gt;`
 A global namespace for most scroll event listeners.
@@ -494,8 +491,8 @@ Shortie for `Object.assign()` static method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| obj | `Record.&lt;string, any&gt;` | a target object |
-| source | `Record.&lt;string, any&gt;` | a source object |
+| obj | `Object` | a target object |
+| source | `Object` | a source object |
 
 <a name="ObjectKeys"></a>
 
@@ -506,7 +503,7 @@ Shortie for `Object.keys()` static method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| obj | `Record.&lt;string, any&gt;` | a target object |
+| obj | `Object` | a target object |
 
 <a name="ObjectValues"></a>
 
@@ -517,7 +514,7 @@ Shortie for `Object.values()` static method.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| obj | `Record.&lt;string, any&gt;` | a target object |
+| obj | `Object` | a target object |
 
 <a name="setElementStyle"></a>
 
