@@ -2,7 +2,7 @@
 
 Before you go ahead with using the library, make sure to take a minute to check:
 * [Install](/thednp/shorter-js/wiki/Install)
-* [API Guide](/thednp/shorter-js/wiki/API-Guide)
+* [JavaScript API](/thednp/shorter-js/wiki/JavaScript-API)
 
 Have fun!
 
