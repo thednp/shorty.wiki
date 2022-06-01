@@ -1,10 +1,10 @@
-# NPM
+## NPM
 
 ```
-npm install shorter-js
+npm install @thednp/shorty
 ```
 
-# Web
+## Web
 ```html
-<script src="//cdn.jsdelivr.net/npm/shorter-js/dist/shorter-js.min.js"></script>
+<script src="//cdn.jsdelivr.net/npm/shorter-js/dist/shorty.min.js"></script>
 ```
